@@ -1,5 +1,5 @@
 <?php
-echo "Welcome to php";
+echo "Welcome to php Tutorials day 1";
 
 echo "Welcome to php day 2";
 
